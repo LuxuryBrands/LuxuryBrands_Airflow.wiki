@@ -1,4 +1,4 @@
-### 1. Airflow 환경 설정 규칙
+## Airflow 환경 설정 규칙
 - 실행 환경별로 (운영/개발) .env, (로컬) .env.local 분리하여 관리
 - Airflow Connection 변수 명칭은 기본 defaut 형식 권장
   ```
@@ -7,7 +7,7 @@
   ```
 - docker compose yaml 파일은 로컬 실행에만 사용된다
 
-### 2. 공동 모듈
+## 공동 모듈
 2-1. Slack   
    - `SlackAlert` : 지정된 Slack 채널로 메세지 전송하는 클래스
 2-2. S3
