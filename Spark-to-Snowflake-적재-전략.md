@@ -31,8 +31,9 @@ result_df.write \
 
 ```
 ### 2. overwrite 전략 → write mode 옵션 `overwrite`
-| 컬럼의 형태가 변경되는 것을 방지하기 위해서 sfOptions 옵션을 추가해야 한다
-| 위 옵션 추가시, df 순서대로 적재된다 -> column name mapping 미지원, 열 갯수가 반드시 일치
+- 컬럼의 형태가 변경되는 것을 방지하기 위해서 sfOptions 옵션을 추가해야 한다  
+- 위 옵션을 추가할 경우, df 컬럼 순서대로 테이블에 적재된다   
+   - 즉 컬럼 명 자동 매핑 을 지원하지 않고, df와 테이블의 컬럼 갯수가 반드시 일치해야 한다 
 ```
 result_df.write \
     .format(SNOWFLAKE_SOURCE_NAME) \
